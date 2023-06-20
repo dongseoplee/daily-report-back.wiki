@@ -6,3 +6,8 @@ Welcome to the daily-report-back wiki!
 * Comment DTO 에서 @Builder 주석처리, board_id 변수 추가
 * `incompatible types: int cannot be converted to String 에러 발생 `
 `원인: @Builder` `해결: @Builder 주석처리 `
+
+### 2023-06-20
+* 회원가입 api 생성
+* user dto, repository, service ... 제작
+* `service 계층에서 private final로 레포지토리 선언 후 레포지토리의 생성자 만들어야 한다.`
