@@ -11,3 +11,6 @@ Welcome to the daily-report-back wiki!
 * 회원가입 api 생성
 * user dto, repository, service ... 제작
 * `service 계층에서 private final로 레포지토리 선언 후 레포지토리의 생성자 만들어야 한다.`
+
+### 2023-06-20
+* 프론트엔드에서 post로 받은 이메일, 비밀번호 데이터베이스로부터 validation 진행
