@@ -13,4 +13,4 @@ Welcome to the daily-report-back wiki!
 * `service 계층에서 private final로 레포지토리 선언 후 레포지토리의 생성자 만들어야 한다.`
 
 ### 2023-06-21
-* 프론트엔드에서 post로 받은 이메일, 비밀번호 데이터베이스로부터 validation 진행
+* 프론트엔드에서 post로 받은 이메일, 비밀번호 데이터베이스에 저장된 이메일, 비밀번호와 동일한지 validation 진행
