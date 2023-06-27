@@ -15,5 +15,9 @@ Welcome to the daily-report-back wiki!
 ### 2023-06-21
 * 프론트엔드에서 post로 받은 이메일, 비밀번호 데이터베이스에 저장된 이메일, 비밀번호와 동일한지 validation 진행
 
-### 2023-06-27
+### 2023-06-26
 * login post 컨트롤러에서 email 정보를 담은(payload) jwt를 발급해서 response
+
+### 2023-06-27
+* commentDTO, boardDTO email 변수 추가
+* comment table과 board_data table에 insert 시 yyyymmdd 컬럼에 현재 날짜 추가되는 트리거 생성
