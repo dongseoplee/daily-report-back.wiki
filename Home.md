@@ -21,3 +21,8 @@ Welcome to the daily-report-back wiki!
 ### 2023-06-27
 * commentDTO, boardDTO email 변수 추가
 * comment table과 board_data table에 insert 시 yyyymmdd 컬럼에 현재 날짜 추가되는 트리거 생성
+
+### 2023-06-28
+* Spring JPA Pageable 사용해서 페이지네이션 구현
+* 쿼리 파라미터를 pageable에 넘겨서 DB에 쿼리문 날린다.
+* page=0 부터 시작 (0번이 첫페이지)
