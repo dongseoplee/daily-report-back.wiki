@@ -26,3 +26,7 @@ Welcome to the daily-report-back wiki!
 * Spring JPA Pageable 사용해서 페이지네이션 구현
 * 쿼리 파라미터를 pageable에 넘겨서 DB에 쿼리문 날린다.
 * page=0 부터 시작 (0번이 첫페이지)
+
+### 2023-06-30
+* delete mapping 메소드, 로직 서비스 구현
+* DB에서 삭제 보다는 delete_yn 컬럼을 생성해서 yn으로 처리할지 고민
