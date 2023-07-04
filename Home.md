@@ -30,3 +30,6 @@ Welcome to the daily-report-back wiki!
 ### 2023-06-30
 * delete mapping 메소드, 로직 서비스 구현
 * DB에서 삭제 보다는 delete_yn 컬럼을 생성해서 yn으로 처리할지 고민
+
+### 2023-07-03
+* 프론트에서 댓글 id(PK) 받아 id 값을 이용해 댓글 삭제 로직 구현
