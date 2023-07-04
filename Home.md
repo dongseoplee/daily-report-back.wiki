@@ -33,3 +33,10 @@ Welcome to the daily-report-back wiki!
 
 ### 2023-07-03
 * 프론트에서 댓글 id(PK) 받아 id 값을 이용해 댓글 삭제 로직 구현
+
+### 2023-07-04
+* @PutMapping() 사용해서 게시글 수정 구현
+* DB에서 기존 데이터 가져와서 getter, setter를 사용해 새로운 데이터로 변경 후 저장
+* `Optional<Board> optionalBoard = boardRepository.findById(board_id);`
+* `Board board = optionalBoard.get();`
+* `board.setTitle(boardDTO.getTitle());`
