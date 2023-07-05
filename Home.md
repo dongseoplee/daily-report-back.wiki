@@ -40,3 +40,8 @@ Welcome to the daily-report-back wiki!
 * `Optional<Board> optionalBoard = boardRepository.findById(board_id);`
 * `Board board = optionalBoard.get();`
 * `board.setTitle(boardDTO.getTitle());`
+
+### 2023-07-05
+* @PutMapping() 사용해서 댓글 수정 구현
+* 게시글 수정 로직과 동일
+* 게시글, 댓글 수정 시 등록 날짜 수정한 날짜로 변경하는 트리거 생성
